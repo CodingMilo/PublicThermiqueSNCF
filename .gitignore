@@ -1,0 +1,40 @@
+# ----------------------------
+# Environnement / éditeur
+# ----------------------------
+
+.vscode/
+
+# ----------------------------
+# Python / notebooks
+# ----------------------------
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# ----------------------------
+# Rapport 
+# ----------------------------
+
+RAPPORT/
+
+# ----------------------------
+# Résultats et sorties de calcul
+# ----------------------------
+
+results/
+output/
+MODELE_THERMIQUE/sensitivity_analysis/archives_sensitivity/
+MODELE_THERMIQUE/compute_result/
+MODELE_THERMIQUE/compute_results/
+MODELE_THERMIQUE/dashboard/compute_results/
+
+# Fichiers de données générées lourdes
+*.nc
+
+# ----------------------------
+# Divers
+# ----------------------------
+
+*.log
+.DS_Store
